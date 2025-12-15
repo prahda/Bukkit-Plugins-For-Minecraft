@@ -1,0 +1,26 @@
+name: PradaPlugins
+version: 1.0
+main: br.com.prada.PradaPlugins
+api-version: 1.8
+
+commands:
+  account:
+    description: Gerencia tags e ranks dos jogadores
+    usage: /account <nick> package tag <TAG>
+
+  tag:
+    description: Abre a lista de TAGs disponíveis
+    usage: /tag
+
+  verinfo:
+    description: Mostra informações do jogador
+    usage: /verinfo <nick>
+
+permissions:
+  prada.admin:
+    description: Permite usar /account
+    default: op
+
+  prada.info:
+    description: Permite usar /verinfo
+    default: true
